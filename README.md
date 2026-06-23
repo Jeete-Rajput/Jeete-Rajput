@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Jitendra Singh</h1>
-<h3 align="center">A passionate Software Engineer From India.</h3>
+<h3 align="center">B.Tech Computer Science Student | Aspiring Full-Stack Developer.</h3>
 <img align=“right” alt=“coding” width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/4ef46b80-d319-48f5-abe4-a246a6e47d03" />
 ￼”>
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=jeete-rajput&label=Profile%20views&color=0e75b6&style=flat" alt="jeete-rajput" /> </p>
